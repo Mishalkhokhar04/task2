@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Sheet — Image Gallery</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="masthead">
+    <div class="masthead__roll">ROLL NO. 01</div>
+    <h1 class="masthead__title">Contact Sheet</h1>
+    <div class="masthead__meta">36 EXP · ISO 400 · SELECTS MARKED IN AMBER</div>
+  </header>
+
+  <nav class="filters" aria-label="Category filters">
+    <button class="filter active" data-filter="all">All Frames</button>
+    <button class="filter" data-filter="nature">Nature</button>
+    <button class="filter" data-filter="urban">Urban</button>
+    <button class="filter" data-filter="portrait">Portrait</button>
+    <button class="filter" data-filter="abstract">Abstract</button>
+  </nav>
+
+  <main class="sheet" id="sheet"></main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" id="lbClose" aria-label="Close">&times;</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lbPrev" aria-label="Previous image">&#8249;</button>
+    <figure class="lightbox__frame">
+      <img id="lbImage" src="" alt="">
+      <figcaption id="lbCaption"></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" id="lbNext" aria-label="Next image">&#8250;</button>
+    <div class="lightbox__counter" id="lbCounter"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
